@@ -1,0 +1,768 @@
+{
+ "skills": [
+  {
+   "name": "Programming Fundamentals",
+   "category": "Programming",
+   "description": "Variables, control flow, functions and basic problem solving.",
+   "resourceTitle": "CS50x: Introduction to Computer Science",
+   "resourceUrl": "https://cs50.harvard.edu/x/"
+  },
+  {
+   "name": "Java",
+   "category": "Programming",
+   "description": "Core Java language, collections, exceptions and streams.",
+   "resourceTitle": "Learn Java (dev.java)",
+   "resourceUrl": "https://dev.java/learn/"
+  },
+  {
+   "name": "OOP Concepts",
+   "category": "Programming",
+   "description": "Classes, inheritance, polymorphism, encapsulation and abstraction.",
+   "resourceTitle": "Oracle Java Tutorial: OOP Concepts",
+   "resourceUrl": "https://docs.oracle.com/javase/tutorial/java/concepts/"
+  },
+  {
+   "name": "Data Structures & Algorithms",
+   "category": "Programming",
+   "description": "Arrays, lists, trees, graphs, sorting and complexity analysis.",
+   "resourceTitle": "Data Structures - GeeksforGeeks",
+   "resourceUrl": "https://www.geeksforgeeks.org/data-structures/"
+  },
+  {
+   "name": "Python",
+   "category": "Programming",
+   "description": "Python syntax, standard library and scripting.",
+   "resourceTitle": "The Python Tutorial",
+   "resourceUrl": "https://docs.python.org/3/tutorial/"
+  },
+  {
+   "name": "Spring Boot",
+   "category": "Backend",
+   "description": "Building production-ready Java applications with Spring Boot.",
+   "resourceTitle": "Getting Started with Spring Boot",
+   "resourceUrl": "https://spring.io/guides/gs/spring-boot"
+  },
+  {
+   "name": "Hibernate / JPA",
+   "category": "Backend",
+   "description": "Object-relational mapping and data access with JPA.",
+   "resourceTitle": "Accessing Data with JPA",
+   "resourceUrl": "https://spring.io/guides/gs/accessing-data-jpa"
+  },
+  {
+   "name": "HTTP Fundamentals",
+   "category": "Backend",
+   "description": "Requests, responses, methods, status codes and headers.",
+   "resourceTitle": "MDN: HTTP",
+   "resourceUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  {
+   "name": "REST APIs",
+   "category": "Backend",
+   "description": "Designing and consuming RESTful web services.",
+   "resourceTitle": "REST API Tutorial",
+   "resourceUrl": "https://restfulapi.net/"
+  },
+  {
+   "name": "JWT Authentication",
+   "category": "Backend",
+   "description": "Token based authentication and authorization.",
+   "resourceTitle": "Introduction to JSON Web Tokens",
+   "resourceUrl": "https://jwt.io/introduction"
+  },
+  {
+   "name": "JUnit & Testing",
+   "category": "Backend",
+   "description": "Unit and integration testing for Java applications.",
+   "resourceTitle": "JUnit 5 User Guide",
+   "resourceUrl": "https://junit.org/junit5/docs/current/user-guide/"
+  },
+  {
+   "name": "Node.js",
+   "category": "Backend",
+   "description": "Server-side JavaScript runtime, modules and npm.",
+   "resourceTitle": "Learn Node.js",
+   "resourceUrl": "https://nodejs.org/en/learn"
+  },
+  {
+   "name": "Express.js",
+   "category": "Backend",
+   "description": "Minimal web framework for Node.js APIs.",
+   "resourceTitle": "Express: Getting Started",
+   "resourceUrl": "https://expressjs.com/en/starter/installing.html"
+  },
+  {
+   "name": "SQL",
+   "category": "Database",
+   "description": "Querying and modelling relational data.",
+   "resourceTitle": "SQL Tutorial",
+   "resourceUrl": "https://www.w3schools.com/sql/"
+  },
+  {
+   "name": "PostgreSQL",
+   "category": "Database",
+   "description": "Administering and using PostgreSQL.",
+   "resourceTitle": "PostgreSQL Tutorial",
+   "resourceUrl": "https://www.postgresql.org/docs/current/tutorial.html"
+  },
+  {
+   "name": "MongoDB",
+   "category": "Database",
+   "description": "Document database modelling and queries.",
+   "resourceTitle": "MongoDB University",
+   "resourceUrl": "https://learn.mongodb.com/"
+  },
+  {
+   "name": "HTML",
+   "category": "Frontend",
+   "description": "Semantic markup and page structure.",
+   "resourceTitle": "MDN: Learn HTML",
+   "resourceUrl": "https://developer.mozilla.org/en-US/docs/Learn/HTML"
+  },
+  {
+   "name": "CSS",
+   "category": "Frontend",
+   "description": "Styling, layout, flexbox and grid.",
+   "resourceTitle": "MDN: Learn CSS",
+   "resourceUrl": "https://developer.mozilla.org/en-US/docs/Learn/CSS"
+  },
+  {
+   "name": "JavaScript",
+   "category": "Frontend",
+   "description": "Language fundamentals, DOM and asynchronous programming.",
+   "resourceTitle": "The Modern JavaScript Tutorial",
+   "resourceUrl": "https://javascript.info/"
+  },
+  {
+   "name": "TypeScript",
+   "category": "Frontend",
+   "description": "Static typing for JavaScript applications.",
+   "resourceTitle": "TypeScript Handbook",
+   "resourceUrl": "https://www.typescriptlang.org/docs/handbook/intro.html"
+  },
+  {
+   "name": "React",
+   "category": "Frontend",
+   "description": "Component based UI development with hooks.",
+   "resourceTitle": "React: Learn",
+   "resourceUrl": "https://react.dev/learn"
+  },
+  {
+   "name": "Next.js",
+   "category": "Frontend",
+   "description": "Full-stack React framework with routing and SSR.",
+   "resourceTitle": "Next.js Learn",
+   "resourceUrl": "https://nextjs.org/learn"
+  },
+  {
+   "name": "Responsive Design",
+   "category": "Frontend",
+   "description": "Mobile-first layouts that adapt to any screen.",
+   "resourceTitle": "web.dev: Learn Responsive Design",
+   "resourceUrl": "https://web.dev/learn/design"
+  },
+  {
+   "name": "Tailwind CSS",
+   "category": "Frontend",
+   "description": "Utility-first CSS framework.",
+   "resourceTitle": "Tailwind CSS Docs",
+   "resourceUrl": "https://tailwindcss.com/docs"
+  },
+  {
+   "name": "Jest & Frontend Testing",
+   "category": "Frontend",
+   "description": "Testing JavaScript and React components.",
+   "resourceTitle": "Jest: Getting Started",
+   "resourceUrl": "https://jestjs.io/docs/getting-started"
+  },
+  {
+   "name": "Git & GitHub",
+   "category": "Tools",
+   "description": "Version control, branching and collaboration.",
+   "resourceTitle": "Pro Git Book",
+   "resourceUrl": "https://git-scm.com/book/en/v2"
+  },
+  {
+   "name": "Linux & CLI",
+   "category": "Tools",
+   "description": "Shell navigation, permissions and processes.",
+   "resourceTitle": "Linux Journey",
+   "resourceUrl": "https://linuxjourney.com/"
+  },
+  {
+   "name": "Shell Scripting",
+   "category": "Tools",
+   "description": "Automating tasks with Bash scripts.",
+   "resourceTitle": "Bash Reference Manual",
+   "resourceUrl": "https://www.gnu.org/software/bash/manual/"
+  },
+  {
+   "name": "Networking Basics",
+   "category": "Tools",
+   "description": "TCP/IP, DNS, load balancing and firewalls.",
+   "resourceTitle": "Cloudflare Learning Center",
+   "resourceUrl": "https://www.cloudflare.com/learning/"
+  },
+  {
+   "name": "Excel / Spreadsheets",
+   "category": "Data",
+   "description": "Formulas, pivot tables and data cleaning in spreadsheets.",
+   "resourceTitle": "Microsoft Excel Help",
+   "resourceUrl": "https://support.microsoft.com/en-us/excel"
+  },
+  {
+   "name": "Statistics",
+   "category": "Data",
+   "description": "Descriptive statistics, probability and hypothesis testing.",
+   "resourceTitle": "Khan Academy: Statistics",
+   "resourceUrl": "https://www.khanacademy.org/math/statistics-probability"
+  },
+  {
+   "name": "Pandas & NumPy",
+   "category": "Data",
+   "description": "Data wrangling and numerical computing in Python.",
+   "resourceTitle": "10 Minutes to pandas",
+   "resourceUrl": "https://pandas.pydata.org/docs/user_guide/10min.html"
+  },
+  {
+   "name": "Data Visualization",
+   "category": "Data",
+   "description": "Charts and dashboards that communicate insights.",
+   "resourceTitle": "Matplotlib: Getting Started",
+   "resourceUrl": "https://matplotlib.org/stable/users/getting_started/"
+  },
+  {
+   "name": "Docker",
+   "category": "DevOps",
+   "description": "Containerizing and running applications.",
+   "resourceTitle": "Docker: Get Started",
+   "resourceUrl": "https://docs.docker.com/get-started/"
+  },
+  {
+   "name": "CI/CD",
+   "category": "DevOps",
+   "description": "Automated build, test and deployment pipelines.",
+   "resourceTitle": "GitHub Actions Docs",
+   "resourceUrl": "https://docs.github.com/en/actions"
+  },
+  {
+   "name": "Kubernetes",
+   "category": "DevOps",
+   "description": "Orchestrating containers at scale.",
+   "resourceTitle": "Kubernetes Tutorials",
+   "resourceUrl": "https://kubernetes.io/docs/tutorials/"
+  },
+  {
+   "name": "Cloud Fundamentals",
+   "category": "DevOps",
+   "description": "Core cloud services: compute, storage, networking, IAM.",
+   "resourceTitle": "AWS: Getting Started",
+   "resourceUrl": "https://aws.amazon.com/getting-started/"
+  },
+  {
+   "name": "Terraform",
+   "category": "DevOps",
+   "description": "Infrastructure as code.",
+   "resourceTitle": "HashiCorp Terraform Tutorials",
+   "resourceUrl": "https://developer.hashicorp.com/terraform/tutorials"
+  },
+  {
+   "name": "Monitoring & Logging",
+   "category": "DevOps",
+   "description": "Metrics, logs and alerting for production systems.",
+   "resourceTitle": "Prometheus Overview",
+   "resourceUrl": "https://prometheus.io/docs/introduction/overview/"
+  }
+ ],
+ "prerequisites": [
+  [
+   "Java",
+   "Programming Fundamentals"
+  ],
+  [
+   "OOP Concepts",
+   "Programming Fundamentals"
+  ],
+  [
+   "Data Structures & Algorithms",
+   "Programming Fundamentals"
+  ],
+  [
+   "Python",
+   "Programming Fundamentals"
+  ],
+  [
+   "Spring Boot",
+   "Java"
+  ],
+  [
+   "Spring Boot",
+   "OOP Concepts"
+  ],
+  [
+   "Hibernate / JPA",
+   "Spring Boot"
+  ],
+  [
+   "Hibernate / JPA",
+   "SQL"
+  ],
+  [
+   "REST APIs",
+   "HTTP Fundamentals"
+  ],
+  [
+   "JWT Authentication",
+   "REST APIs"
+  ],
+  [
+   "JUnit & Testing",
+   "Java"
+  ],
+  [
+   "Node.js",
+   "JavaScript"
+  ],
+  [
+   "Express.js",
+   "Node.js"
+  ],
+  [
+   "Express.js",
+   "HTTP Fundamentals"
+  ],
+  [
+   "PostgreSQL",
+   "SQL"
+  ],
+  [
+   "MongoDB",
+   "Node.js"
+  ],
+  [
+   "CSS",
+   "HTML"
+  ],
+  [
+   "JavaScript",
+   "Programming Fundamentals"
+  ],
+  [
+   "TypeScript",
+   "JavaScript"
+  ],
+  [
+   "React",
+   "JavaScript"
+  ],
+  [
+   "React",
+   "HTML"
+  ],
+  [
+   "React",
+   "CSS"
+  ],
+  [
+   "Next.js",
+   "React"
+  ],
+  [
+   "Responsive Design",
+   "CSS"
+  ],
+  [
+   "Tailwind CSS",
+   "CSS"
+  ],
+  [
+   "Jest & Frontend Testing",
+   "JavaScript"
+  ],
+  [
+   "Shell Scripting",
+   "Linux & CLI"
+  ],
+  [
+   "Pandas & NumPy",
+   "Python"
+  ],
+  [
+   "Data Visualization",
+   "Pandas & NumPy"
+  ],
+  [
+   "Docker",
+   "Linux & CLI"
+  ],
+  [
+   "CI/CD",
+   "Git & GitHub"
+  ],
+  [
+   "CI/CD",
+   "Docker"
+  ],
+  [
+   "Kubernetes",
+   "Docker"
+  ],
+  [
+   "Cloud Fundamentals",
+   "Linux & CLI"
+  ],
+  [
+   "Terraform",
+   "Cloud Fundamentals"
+  ],
+  [
+   "Monitoring & Logging",
+   "Docker"
+  ]
+ ],
+ "roles": [
+  {
+   "name": "Java Backend Developer",
+   "description": "Builds secure, scalable server-side applications and REST APIs using Java and Spring Boot.",
+   "skills": [
+    {
+     "skill": "Programming Fundamentals",
+     "level": 2,
+     "weight": 2
+    },
+    {
+     "skill": "Java",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "OOP Concepts",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "Data Structures & Algorithms",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Spring Boot",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "REST APIs",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "SQL",
+     "level": 2,
+     "weight": 4
+    },
+    {
+     "skill": "PostgreSQL",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Hibernate / JPA",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "JWT Authentication",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "JUnit & Testing",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Git & GitHub",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Docker",
+     "level": 2,
+     "weight": 2
+    }
+   ]
+  },
+  {
+   "name": "MERN Stack Developer",
+   "description": "Builds full-stack web apps with MongoDB, Express.js, React and Node.js.",
+   "skills": [
+    {
+     "skill": "HTML",
+     "level": 3,
+     "weight": 3
+    },
+    {
+     "skill": "CSS",
+     "level": 3,
+     "weight": 3
+    },
+    {
+     "skill": "JavaScript",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "React",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "Node.js",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "Express.js",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "MongoDB",
+     "level": 2,
+     "weight": 4
+    },
+    {
+     "skill": "REST APIs",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "JWT Authentication",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Git & GitHub",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "TypeScript",
+     "level": 2,
+     "weight": 2
+    }
+   ]
+  },
+  {
+   "name": "Frontend Developer",
+   "description": "Creates fast, accessible and responsive user interfaces for the web.",
+   "skills": [
+    {
+     "skill": "HTML",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "CSS",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "JavaScript",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "React",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "TypeScript",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Responsive Design",
+     "level": 3,
+     "weight": 3
+    },
+    {
+     "skill": "Tailwind CSS",
+     "level": 2,
+     "weight": 2
+    },
+    {
+     "skill": "Next.js",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "REST APIs",
+     "level": 2,
+     "weight": 2
+    },
+    {
+     "skill": "Jest & Frontend Testing",
+     "level": 2,
+     "weight": 2
+    },
+    {
+     "skill": "Git & GitHub",
+     "level": 2,
+     "weight": 3
+    }
+   ]
+  },
+  {
+   "name": "Data Analyst",
+   "description": "Turns raw data into insights using SQL, Python, statistics and visualization.",
+   "skills": [
+    {
+     "skill": "Programming Fundamentals",
+     "level": 2,
+     "weight": 2
+    },
+    {
+     "skill": "SQL",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "Excel / Spreadsheets",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "Python",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "Pandas & NumPy",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "Statistics",
+     "level": 2,
+     "weight": 4
+    },
+    {
+     "skill": "Data Visualization",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "Git & GitHub",
+     "level": 1,
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "name": "DevOps Engineer",
+   "description": "Automates build, deployment and operation of reliable infrastructure.",
+   "skills": [
+    {
+     "skill": "Linux & CLI",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "Shell Scripting",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Git & GitHub",
+     "level": 3,
+     "weight": 3
+    },
+    {
+     "skill": "Docker",
+     "level": 3,
+     "weight": 5
+    },
+    {
+     "skill": "CI/CD",
+     "level": 3,
+     "weight": 4
+    },
+    {
+     "skill": "Kubernetes",
+     "level": 2,
+     "weight": 4
+    },
+    {
+     "skill": "Cloud Fundamentals",
+     "level": 2,
+     "weight": 4
+    },
+    {
+     "skill": "Terraform",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Monitoring & Logging",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Networking Basics",
+     "level": 2,
+     "weight": 3
+    },
+    {
+     "skill": "Python",
+     "level": 2,
+     "weight": 2
+    }
+   ]
+  }
+ ],
+ "demoSkills": [
+  {
+   "skill": "Programming Fundamentals",
+   "level": 3
+  },
+  {
+   "skill": "Java",
+   "level": 3
+  },
+  {
+   "skill": "OOP Concepts",
+   "level": 3
+  },
+  {
+   "skill": "Data Structures & Algorithms",
+   "level": 2
+  },
+  {
+   "skill": "SQL",
+   "level": 2
+  },
+  {
+   "skill": "Git & GitHub",
+   "level": 2
+  },
+  {
+   "skill": "Spring Boot",
+   "level": 1
+  },
+  {
+   "skill": "HTML",
+   "level": 2
+  },
+  {
+   "skill": "CSS",
+   "level": 2
+  },
+  {
+   "skill": "JavaScript",
+   "level": 2
+  }
+ ],
+ "demoTargetRole": "Java Backend Developer"
+}
